@@ -1,0 +1,16 @@
+# System and editor
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+
+# Secrets
+.env
+
+# Prices are downloaded by notebook 01, not redistributed
+data/raw/*
+data/processed/*
+!**/.gitkeep
