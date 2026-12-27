@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Does diversification weaken when it is needed most?</title>
+<desc id="description">Check whether assets move together more in a crisis, whether that change is real or just luck, and how much it would cost in baht.</desc>
+<rect x="0.5" y="0.5" width="959" height="319" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 07</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Does diversification weaken when it is needed most?</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Spreading money helps only if the assets do not all fall together:</text>
+<rect x="32" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="99.3" y="132" width="64" height="64" rx="4" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<path d="M131.9 157.5h0M124.9 159.8h0M144.2 157h0M153.1 174.1h0M132.3 173.7h0M120.4 167.6h0M134.4 157.9h0M143.3 184.9h0M134.2 172.3h0M124.2 146.6h0M128.2 191.3h0M135.7 167.6h0M115 178.4h0M122.6 165.2h0M125.4 163.6h0M156.9 172.5h0M120.1 168.6h0M146.6 172.3h0M151.3 180.1h0M117 166.2h0M119.3 173.8h0M137.6 153.3h0" stroke="#2458bf" stroke-width="4.5" stroke-linecap="round" opacity="0.8"/>
+<rect x="183.3" y="132" width="64" height="64" rx="4" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<path d="M216.9 165.3h0M234 146.3h0M212.1 155.3h0M202.8 171.9h0M224.5 157.2h0M207.3 166.8h0M207.8 175.1h0M201.1 162.7h0M207.7 159.1h0M220.6 162.4h0M224.6 154.5h0M217.2 175.3h0M216.3 155h0M222.1 149.8h0M236.1 144.7h0M242.8 157.3h0M212 189.7h0M226.7 154.6h0M238.8 149.8h0M196.7 189.7h0M212.9 160.1h0M208.3 167.6h0" stroke="#a83b40" stroke-width="4.5" stroke-linecap="round" opacity="0.8"/>
+<text x="48" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">07.1  Calm vs crisis</text>
+<text x="48" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Do assets move together</text>
+<text x="48" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">more in a crisis?</text>
+<line x1="319.7" y1="207" x2="333.7" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M327.9 203L333.7 207L327.9 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="338.7" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="457.2" y1="132" x2="457.2" y2="196" stroke="#17283a" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<line x1="419.2" y1="144.8" x2="523.7" y2="144.8" stroke="#2458bf" stroke-width="5" stroke-linecap="round"/>
+<circle cx="471.4" cy="144.8" r="5.5" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="404" y1="164" x2="552.2" y2="164" stroke="#2458bf" stroke-width="5" stroke-linecap="round"/>
+<circle cx="478.1" cy="164" r="5.5" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="411.6" y1="183.2" x2="561.7" y2="183.2" stroke="#2458bf" stroke-width="5" stroke-linecap="round"/>
+<circle cx="486.6" cy="183.2" r="5.5" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<text x="354.7" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">07.2  Is it real?</text>
+<text x="354.7" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Is that change real,</text>
+<text x="354.7" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">or just luck?</text>
+<line x1="626.3" y1="207" x2="640.3" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M634.6 203L640.3 207L634.6 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="645.3" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="738.7" y="144.1" width="38" height="49.9" rx="3" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="796.7" y="144.1" width="38" height="49.9" rx="0" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="796.7" y="136.4" width="38" height="7.7" rx="0" fill="#a83b40" stroke="none" stroke-width="1"/>
+<line x1="691.7" y1="194" x2="881.7" y2="194" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="661.3" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">07.3  Cost</text>
+<text x="661.3" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">How much would it</text>
+<text x="661.3" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">cost in baht?</text>
+</svg>

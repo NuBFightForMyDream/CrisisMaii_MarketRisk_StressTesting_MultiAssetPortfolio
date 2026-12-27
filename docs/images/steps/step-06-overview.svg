@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">What if the next crisis looks different?</title>
+<desc id="description">Invent a crisis where stocks and the dollar both fall, compare it with the real crises, and find how bad it must get to lose THB 30M.</desc>
+<rect x="0.5" y="0.5" width="959" height="319" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 06</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">What if the next crisis looks different?</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">History may not repeat, so invent a crisis and test it:</text>
+<rect x="32" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="110" y1="134" x2="110" y2="190.8" stroke="#a83b40" stroke-width="5" stroke-linecap="round"/><path d="M114 185L110 190.8L106 185" fill="none" stroke="#a83b40" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="173.3" y1="134" x2="173.3" y2="190.8" stroke="#a83b40" stroke-width="5" stroke-linecap="round"/><path d="M177.3 185L173.3 190.8L169.4 185" fill="none" stroke="#a83b40" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="236.7" y1="134" x2="236.7" y2="162" stroke="#a83b40" stroke-width="5" stroke-linecap="round"/><path d="M240.6 156.2L236.7 162L232.7 156.2" fill="none" stroke="#a83b40" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">06.1  Shock the portfolio</text>
+<text x="48" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">What if stocks and</text>
+<text x="48" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">the dollar both fall?</text>
+<line x1="319.7" y1="207" x2="333.7" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M327.9 203L333.7 207L327.9 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="338.7" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="391" y="136" width="35.5" height="58" rx="3" fill="#2458bf" stroke="#2458bf" stroke-width="2"/>
+<rect x="438.5" y="156.3" width="35.5" height="37.7" rx="3" fill="#2458bf" stroke="#2458bf" stroke-width="2"/>
+<rect x="486" y="183" width="35.5" height="11" rx="3" fill="#2458bf" stroke="#2458bf" stroke-width="2"/>
+<rect x="533.5" y="161.5" width="35.5" height="32.5" rx="3" fill="#ffffff" stroke="#a83b40" stroke-width="2"/>
+<line x1="385" y1="194" x2="575" y2="194" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="354.7" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">06.2  Compare</text>
+<text x="354.7" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Is it worse than the</text>
+<text x="354.7" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">real crises?</text>
+<line x1="626.3" y1="207" x2="640.3" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M634.6 203L640.3 207L634.6 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="645.3" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="691.7" y1="158.9" x2="881.7" y2="158.9" stroke="#a83b40" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<path d="M691.7 192L701.2 191.7L710.7 190.9L720.2 189.9L729.7 188.5L739.2 186.9L748.7 185L758.2 182.9L767.7 180.6L777.2 178.1L786.7 175.4L796.2 172.5L805.7 169.3L815.2 166L824.7 162.6L834.2 158.9L843.7 155L853.2 151L862.7 146.9L872.2 142.5L881.7 138" fill="none" stroke="#2458bf" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="834.2" cy="158.9" r="6" fill="#a83b40" stroke="#ffffff" stroke-width="1.5"/>
+<text x="661.3" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">06.3  Reverse stress test</text>
+<text x="661.3" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">How bad must it get</text>
+<text x="661.3" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">to lose THB 30M?</text>
+</svg>

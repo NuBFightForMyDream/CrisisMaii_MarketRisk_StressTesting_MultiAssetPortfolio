@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Write the recommendation in three lines</title>
+<desc id="description">Three lines to fill in: how much of the THB 65M in USD assets to lock, how the bad day and crisis losses change including hedge cost, and which risk remains.</desc>
+<rect x="0.5" y="0.5" width="959" height="391" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 08.4</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Write the recommendation in three lines</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Fill in the blanks with your own results:</text>
+<rect x="32" y="112" width="896" height="80" rx="10" fill="#eaf1ff" stroke="none" stroke-width="1"/>
+<rect x="48" y="142" width="96" height="20" rx="10" fill="#ffffff" stroke="#2458bf" stroke-width="2"/>
+<rect x="51" y="145" width="38.4" height="14" rx="7" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<text x="117.1" y="158" font-size="17" fill="#2458bf" font-weight="700" text-anchor="middle">?</text>
+<text x="164" y="158" font-size="17" fill="#2458bf" font-weight="700" text-anchor="start">1  Do this</text>
+<text x="314" y="147" font-size="19" fill="#17283a" font-weight="650" text-anchor="start">Lock ____% of the THB 65M in USD assets.</text>
+<text x="314" y="173" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Your choice, based on 08.2</text>
+<rect x="32" y="202" width="896" height="80" rx="10" fill="#eaf1ff" stroke="none" stroke-width="1"/>
+<rect x="52" y="223.2" width="26" height="44.8" rx="3" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<line x1="85" y1="245.6" x2="107" y2="245.6" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M101.2 241.6L107 245.6L101.2 249.6" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="114" y="237.2" width="26" height="30.8" rx="3" fill="#2458bf" stroke="none" stroke-width="1"/>
+<line x1="48" y1="268" x2="144" y2="268" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="164" y="248" font-size="17" fill="#2458bf" font-weight="700" text-anchor="start">2  What changes</text>
+<text x="314" y="237" font-size="19" fill="#17283a" font-weight="650" text-anchor="start">Bad day: ____M → ____M.  Crisis: ____M → ____M.</text>
+<text x="314" y="263" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">From hedge_results, plus the hedge cost from 08.1</text>
+<rect x="32" y="292" width="896" height="80" rx="10" fill="#fcecee" stroke="none" stroke-width="1"/>
+<path d="M48 310L72 320.8L86.4 315.2L110.4 338.7" fill="none" stroke="#a83b40" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110.4" y1="338.7" x2="139.2" y2="356" stroke="#a83b40" stroke-width="3" stroke-linecap="round"/><path d="M136.3 349.6L139.2 356L132.2 356.4" fill="none" stroke="#a83b40" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="164" y="338" font-size="17" fill="#a83b40" font-weight="700" text-anchor="start">3  Still a risk</text>
+<text x="314" y="327" font-size="19" fill="#17283a" font-weight="650" text-anchor="start">We would still lose money if ____________.</text>
+<text x="314" y="353" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Hint: a hedge covers the exchange rate, not falling prices</text>
+</svg>

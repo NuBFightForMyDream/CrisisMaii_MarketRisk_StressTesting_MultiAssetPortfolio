@@ -30,6 +30,10 @@ USD_ASSETS = ["us_equity", "us_bond", "gold", "usd_cash"]
 START_DATE = "2008-01-01"  # TDEX.BK starts on 2008-01-02
 END_DATE = "2026-12-25"  # not included, so the last day is 2026-12-24
 
+# Only for notebook 09. Bitcoin prices start on 2014-09-17, so it stays out of WEIGHTS.
+BITCOIN_TICKER = "BTC-USD"
+BITCOIN_SHARES = [0.0, 0.05, 0.10]
+
 CONFIDENCE = 0.99
 VAR_WINDOW = 250  # trading days
 

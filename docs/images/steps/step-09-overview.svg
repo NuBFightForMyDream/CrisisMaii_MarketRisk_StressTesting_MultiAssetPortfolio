@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Does a little bitcoin change the risk?</title>
+<desc id="description">Four steps to compare the portfolio with 0%, 5% and 10% in bitcoin: add its prices, change the mix, find how much of the risk is bitcoin, and check whether VaR shows the extra risk.</desc>
+<rect x="0.5" y="0.5" width="959" height="319" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 09</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Does a little bitcoin change the risk?</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Four steps to compare the portfolio with 0%, 5% and 10% in bitcoin:</text>
+<rect x="32" y="114" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="48" y="135" width="17" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="68" y="135" width="17" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="88" y="135" width="17" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="108" y="135" width="17" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="128" y="135" width="17" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="48" y="150" width="17" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="68" y="150" width="17" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="88" y="150" width="17" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="108" y="150" width="17" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="128" y="150" width="17" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="48" y="165" width="17" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="68" y="165" width="17" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="88" y="165" width="17" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="108" y="165" width="17" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="128" y="165" width="17" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="48" y="180" width="17" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="68" y="180" width="17" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="88" y="180" width="17" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="108" y="180" width="17" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="128" y="180" width="17" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="157.6" y="172" font-size="26" fill="#485e73" font-weight="700" text-anchor="middle">+</text>
+<circle cx="196" cy="164" r="26" fill="#7a4fb5"/>
+<text x="196" y="169" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">BTC</text>
+<text x="48" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">09.1  Add bitcoin</text>
+<text x="48" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Can we use its</text>
+<text x="48" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">price data?</text>
+<line x1="243" y1="207" x2="257" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M251.2 203L257 207L251.2 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="262" y="114" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="278" y="134" width="59.9" height="15.3" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="338.9" y="134" width="42.5" height="15.3" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="382.4" y="134" width="42.5" height="15.3" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="425.9" y="134" width="16.4" height="15.3" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="443.3" y="134" width="7.7" height="15.3" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="278" y="155.3" width="56.9" height="15.3" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="335.9" y="155.3" width="40.3" height="15.3" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="377.2" y="155.3" width="40.3" height="15.3" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="418.5" y="155.3" width="15.5" height="15.3" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="435" y="155.3" width="7.3" height="15.3" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="443.3" y="155.3" width="7.7" height="15.3" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<rect x="278" y="176.7" width="53.8" height="15.3" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="332.8" y="176.7" width="38.1" height="15.3" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="372" y="176.7" width="38.1" height="15.3" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="411.1" y="176.7" width="14.7" height="15.3" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="426.8" y="176.7" width="6.8" height="15.3" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="434.6" y="176.7" width="16.4" height="15.3" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="278" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">09.2  Change the mix</text>
+<text x="278" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">What do we sell</text>
+<text x="278" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">to buy it?</text>
+<line x1="473" y1="207" x2="487" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M481.2 203L487 207L481.2 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="492" y="114" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="508" y="147" font-size="13" fill="#485e73" font-weight="400" text-anchor="start">Money</text>
+<text x="508" y="179" font-size="13" fill="#485e73" font-weight="400" text-anchor="start">Risk</text>
+<rect x="558" y="134" width="116.8" height="22" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="675.8" y="134" width="6.2" height="22" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<rect x="558" y="166" width="97.8" height="22" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="656.8" y="166" width="25.2" height="22" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="508" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">09.3  Risk share</text>
+<text x="508" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">How much of the</text>
+<text x="508" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">risk is bitcoin?</text>
+<line x1="703" y1="207" x2="717" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M711.2 203L717 207L711.2 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="722" y="114" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="740" y="168.8" width="20.9" height="25.2" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="764.9" y="167" width="20.9" height="27" rx="2" fill="#b79adf" stroke="none" stroke-width="1"/>
+<rect x="789.7" y="167" width="20.9" height="27" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<rect x="839.4" y="168.8" width="20.9" height="25.2" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="864.3" y="155.6" width="20.9" height="38.4" rx="2" fill="#b79adf" stroke="none" stroke-width="1"/>
+<rect x="889.1" y="141.8" width="20.9" height="52.2" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<line x1="738" y1="194" x2="912" y2="194" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="738" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">09.4  VaR vs crises</text>
+<text x="738" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Does VaR show</text>
+<text x="738" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">the extra risk?</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Were there too many breaches?</title>
+<desc id="description">About 47 breaches are expected. Historical VaR had 56 (Kupiec p = 0.19, passes). Parametric VaR had 74 (p = 0.0002, fails). The Basel light counts breaches in 250 days: green 0 to 4, yellow 5 to 9, red 10 or more. Historical VaR was green 75%, yellow 20% and red 5% of the time.</desc>
+<rect x="0.5" y="0.5" width="959" height="381" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 04.2</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Were there too many breaches?</text>
+<rect x="32" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="48" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Historical: passes</text>
+<rect x="80" y="188.6" width="64" height="59.4" rx="3" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<text x="112" y="182.6" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">47</text>
+<text x="112" y="266" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">Expected</text>
+<rect x="208" y="176.9" width="64" height="71.1" rx="3" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="240" y="170.9" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">56</text>
+<text x="240" y="266" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">Actual</text>
+<line x1="48" y1="248" x2="304" y2="248" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">p = 0.19, so the extra breaches</text>
+<text x="48" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">could be chance.</text>
+<rect x="336" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="352" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Parametric: fails</text>
+<rect x="384" y="188.6" width="64" height="59.4" rx="3" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<text x="416" y="182.6" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">47</text>
+<text x="416" y="266" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">Expected</text>
+<rect x="512" y="154" width="64" height="94" rx="3" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="544" y="148" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">74</text>
+<text x="544" y="266" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">Actual</text>
+<line x1="352" y1="248" x2="608" y2="248" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="352" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">p = 0.0002, so this is not chance.</text>
+<text x="352" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Its VaR is too low.</text>
+<rect x="640" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="656" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Basel traffic light</text>
+<rect x="656" y="136" width="256" height="40" rx="6" fill="#e7f5f1" stroke="none" stroke-width="1"/>
+<circle cx="676" cy="156" r="9" fill="#08776c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="694" y="161" font-size="15" fill="#17283a" font-weight="650" text-anchor="start">Green</text>
+<text x="794" y="161" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">0–4</text>
+<text x="900" y="161" font-size="16" fill="#17283a" font-weight="700" text-anchor="end">75%</text>
+<rect x="656" y="182" width="256" height="40" rx="6" fill="#fff3d9" stroke="none" stroke-width="1"/>
+<circle cx="676" cy="202" r="9" fill="#d99a00" stroke="#ffffff" stroke-width="1.5"/>
+<text x="694" y="207" font-size="15" fill="#17283a" font-weight="650" text-anchor="start">Yellow</text>
+<text x="794" y="207" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">5–9</text>
+<text x="900" y="207" font-size="16" fill="#17283a" font-weight="700" text-anchor="end">20%</text>
+<rect x="656" y="228" width="256" height="40" rx="6" fill="#fcecee" stroke="none" stroke-width="1"/>
+<circle cx="676" cy="248" r="9" fill="#a83b40" stroke="#ffffff" stroke-width="1.5"/>
+<text x="694" y="253" font-size="15" fill="#17283a" font-weight="650" text-anchor="start">Red</text>
+<text x="794" y="253" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">10+</text>
+<text x="900" y="253" font-size="16" fill="#17283a" font-weight="700" text-anchor="end">5%</text>
+<text x="656" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Breaches in 250 days, and how often</text>
+<text x="656" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">historical VaR was in each zone.</text>
+<text x="32" y="362" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Kupiec checks the total. The traffic light checks each 250-day stretch.</text>
+</svg>

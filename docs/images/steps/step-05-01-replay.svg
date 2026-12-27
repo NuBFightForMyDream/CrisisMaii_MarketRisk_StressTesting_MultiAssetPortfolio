@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="406" viewBox="0 0 960 406" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Put today’s portfolio through an old crisis</title>
+<desc id="description">Start with THB 100M at the last close before the COVID-19 window, apply the real daily returns, and find the lowest point: THB 84.1M on 18 March 2020.</desc>
+<rect x="0.5" y="0.5" width="959" height="405" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 05.1</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Put today’s portfolio through an old crisis</text>
+<rect x="32" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="58" cy="110" r="12" fill="#2458bf"/>
+<text x="58" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="78" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Start the day before</text>
+<line x1="82" y1="147.2" x2="304" y2="147.2" stroke="#aebdcc" stroke-width="1" stroke-dasharray="4 4" stroke-linecap="round"/>
+<text x="72" y="152.2" font-size="13" fill="#485e73" font-weight="400" text-anchor="end">100</text>
+<line x1="82" y1="252" x2="304" y2="252" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<circle cx="82" cy="147.2" r="7" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<text x="94" y="173.2" font-size="16" fill="#2458bf" font-weight="700" text-anchor="start">THB 100M</text>
+<text x="94" y="193.2" font-size="14" fill="#485e73" font-weight="400" text-anchor="start">19 February 2020</text>
+<text x="82" y="269" font-size="13" fill="#485e73" font-weight="400" text-anchor="start">Start</text>
+<text x="304" y="269" font-size="13" fill="#485e73" font-weight="400" text-anchor="end">End of window</text>
+<text x="48" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Use the last close before the</text>
+<text x="48" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">COVID-19 window opens.</text>
+<rect x="336" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="362" cy="110" r="12" fill="#2458bf"/>
+<text x="362" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="382" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Replay the real days</text>
+<line x1="386" y1="147.2" x2="608" y2="147.2" stroke="#aebdcc" stroke-width="1" stroke-dasharray="4 4" stroke-linecap="round"/>
+<text x="382" y="152.2" font-size="13" fill="#485e73" font-weight="400" text-anchor="end">100</text>
+<line x1="386" y1="252" x2="608" y2="252" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<path d="M386 147.2L392.8 145.5L413 148.1L419.8 152.3L426.5 155.8L433.2 159.3L440 164.3L460.2 162.2L467 158.6L473.8 157.1L480.5 156.1L487.2 159.1L507.5 170.9L514.2 169.9L521 176.1L527.8 190.8L534.5 185.5L554.8 192.3L561.5 191.5L568.2 196.2L575 195.2L581.8 187.8L602 192.8" fill="none" stroke="#2458bf" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="386" y="269" font-size="13" fill="#485e73" font-weight="400" text-anchor="start">Start</text>
+<text x="608" y="269" font-size="13" fill="#485e73" font-weight="400" text-anchor="end">End of window</text>
+<text x="352" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Apply the returns that really</text>
+<text x="352" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">happened, day after day.</text>
+<rect x="640" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="666" cy="110" r="12" fill="#2458bf"/>
+<text x="666" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="686" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Stop at the lowest point</text>
+<line x1="690" y1="147.2" x2="912" y2="147.2" stroke="#aebdcc" stroke-width="1" stroke-dasharray="4 4" stroke-linecap="round"/>
+<text x="686" y="152.2" font-size="13" fill="#485e73" font-weight="400" text-anchor="end">100</text>
+<line x1="690" y1="252" x2="912" y2="252" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<path d="M690 147.2L696.8 145.5L717 148.1L723.8 152.3L730.5 155.8L737.2 159.3L744 164.3L764.2 162.2L771 158.6L777.8 157.1L784.5 156.1L791.2 159.1L811.5 170.9L818.2 169.9L825 176.1L831.8 190.8L838.5 185.5L858.8 192.3L865.5 191.5L872.2 196.2L879 195.2L885.8 187.8L906 192.8" fill="none" stroke="#7ea2e6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="872.2" cy="196.2" r="6.5" fill="#a83b40" stroke="#ffffff" stroke-width="1.5"/>
+<text x="872.2" y="219.2" font-size="16" fill="#a83b40" font-weight="700" text-anchor="middle">84.1</text>
+<text x="690" y="269" font-size="13" fill="#485e73" font-weight="400" text-anchor="start">Start</text>
+<text x="912" y="269" font-size="13" fill="#485e73" font-weight="400" text-anchor="end">End of window</text>
+<text x="656" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">18 March 2020: THB 84.1M left,</text>
+<text x="656" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">down 15.9M.</text>
+<text x="32" y="362" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">If COVID-19 happened again, the portfolio would be down THB 15.9M at its worst.</text>
+<text x="32" y="386" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Do the same for 2008 and 2022.</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="365" viewBox="0 0 1000 365" role="img" aria-labelledby="title desc" font-family="Thonburi, 'Noto Sans Thai', Tahoma, sans-serif">
+  <title id="title">TDEX.BK กับ SPY มาจากไหน?</title>
+  <desc id="desc">หุ้นไทยกลุ่ม SET50 มีกองทุน ThaiDEX SET50 ETF ติดตามดัชนี ตลาดไทยใช้รหัส TDEX ส่วน Yahoo Finance ใช้ TDEX.BK โค้ดตั้งชื่อคอลัมน์ว่า thai_equity หุ้นสหรัฐฯ กลุ่ม S&amp;P 500 มีกองทุน SPDR S&amp;P 500 ETF Trust ติดตามดัชนี Yahoo Finance ใช้ SPY โค้ดตั้งชื่อคอลัมน์ว่า us_equity</desc>
+  <defs>
+    <path id="arrow" d="M-7 0h14m-5-5 5 5-5 5" fill="none" stroke="#566c80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect x="1" y="1" width="998" height="363" rx="20" fill="white" stroke="#d1dce6" stroke-width="2"/>
+  <text x="30" y="54" font-size="31" font-weight="bold" fill="#142b3e">TDEX.BK กับ SPY มาจากไหน?</text>
+  <text x="30" y="85" font-size="18" fill="#4c6376">อ่านจากซ้ายไปขวา ตั้งแต่กลุ่มหุ้นที่อยากจำลองจนถึงชื่อคอลัมน์ในไฟล์</text>
+
+  <g text-anchor="middle" font-size="16" font-weight="bold" fill="#435970">
+    <text x="97" y="132">กลุ่มหุ้น</text>
+    <text x="268" y="132">ดัชนี</text>
+    <text x="477" y="132">กองทุน ETF</text>
+    <text x="684" y="132">รหัส Yahoo Finance</text>
+    <text x="871" y="132">ชื่อคอลัมน์ในโค้ด</text>
+  </g>
+
+  <g fill="#e8f5ef">
+    <rect x="30" y="145" width="134" height="69" rx="10"/>
+    <rect x="190" y="145" width="156" height="69" rx="10"/>
+    <rect x="372" y="145" width="210" height="69" rx="10"/>
+    <rect x="608" y="145" width="152" height="69" rx="10"/>
+    <rect x="786" y="145" width="184" height="69" rx="10" fill="#ccebe0"/>
+  </g>
+  <g fill="#eaf0fe">
+    <rect x="30" y="226" width="134" height="69" rx="10"/>
+    <rect x="190" y="226" width="156" height="69" rx="10"/>
+    <rect x="372" y="226" width="210" height="69" rx="10"/>
+    <rect x="608" y="226" width="152" height="69" rx="10"/>
+    <rect x="786" y="226" width="184" height="69" rx="10" fill="#d7e4ff"/>
+  </g>
+  <g>
+    <use href="#arrow" x="177" y="179"/><use href="#arrow" x="359" y="179"/>
+    <use href="#arrow" x="595" y="179"/><use href="#arrow" x="773" y="179"/>
+    <use href="#arrow" x="177" y="260"/><use href="#arrow" x="359" y="260"/>
+    <use href="#arrow" x="595" y="260"/><use href="#arrow" x="773" y="260"/>
+  </g>
+  <g text-anchor="middle" fill="#142b3e">
+    <g font-weight="bold" font-size="19">
+      <text x="97" y="185">หุ้นไทย</text>
+      <text x="268" y="174">SET50</text>
+      <text x="477" y="174">ThaiDEX SET50 ETF</text>
+      <text x="684" y="174" font-family="Menlo, monospace">TDEX.BK</text>
+      <text x="878" y="185" fill="#09594e" font-family="Menlo, monospace">thai_equity</text>
+      <text x="97" y="266">หุ้นสหรัฐฯ</text>
+      <text x="268" y="255">S&amp;P 500</text>
+      <text x="477" y="255">SPDR S&amp;P 500 ETF</text>
+      <text x="684" y="255" font-family="Menlo, monospace">SPY</text>
+      <text x="878" y="266" fill="#234e9b" font-family="Menlo, monospace">us_equity</text>
+    </g>
+    <g fill="#4c6376" font-size="15">
+      <text x="268" y="197">หุ้นใหญ่ 50 ตัว</text>
+      <text x="477" y="197">รหัสในตลาดไทยคือ TDEX</text>
+      <text x="684" y="197">ราคาเป็นบาท</text>
+      <text x="268" y="278">หุ้นใหญ่ราว 500 ตัว</text>
+      <text x="477" y="278">รหัสในตลาดสหรัฐฯ คือ SPY</text>
+      <text x="684" y="278">ราคาเป็นดอลลาร์</text>
+    </g>
+  </g>
+
+  <path d="M30 315h940" stroke="#d1dce6"/>
+  <text x="30" y="343" font-size="17" fill="#435970">ดัชนีสรุปการเคลื่อนไหวของหุ้นทั้งกลุ่ม · ETF เป็นกองทุนที่ซื้อขายได้และพยายามให้ผลตอบแทนใกล้ดัชนี</text>
+</svg>

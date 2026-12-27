@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Put your crisis next to the real ones</title>
+<desc id="description">THB million for 2008, COVID-19, 2022 and the strong baht scenario. Total: −24.5, −15.9, −4.6, −13.8. US bonds: +0.6, +1.5, −1.8, −0.5. USD cash: +0.1, +0.2, +0.3, −0.3.</desc>
+<rect x="0.5" y="0.5" width="959" height="397" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 06.2</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Put your crisis next to the real ones</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">THB million. The dashed line separates real crises from the invented one.</text>
+<rect x="32" y="112" width="288" height="212" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="48" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Total loss</text>
+<text x="48" y="180.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">2008</text>
+<rect x="170" y="166.5" width="93.1" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="165" y="180.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="end">−24.5</text>
+<text x="48" y="211.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">COVID-19</text>
+<rect x="202.7" y="197.5" width="60.4" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="197.7" y="211.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="end">−15.9</text>
+<text x="48" y="242.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">2022</text>
+<rect x="245.6" y="228.5" width="17.5" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="240.6" y="242.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="end">−4.6</text>
+<text x="48" y="273.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Strong baht</text>
+<rect x="210.7" y="259.5" width="52.5" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="205.7" y="273.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="end">−13.8</text>
+<line x1="263.1" y1="162" x2="263.1" y2="282" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="253" x2="304" y2="253" stroke="#485e73" stroke-width="1" stroke-dasharray="3 4" stroke-linecap="round"/>
+<text x="48" y="310" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Third largest of the four.</text>
+<rect x="336" y="112" width="288" height="212" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="352" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">US bonds</text>
+<text x="352" y="180.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">2008</text>
+<rect x="526.8" y="166.5" width="17.6" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="549.4" y="180.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">+0.6</text>
+<text x="352" y="211.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">COVID-19</text>
+<rect x="526.8" y="197.5" width="44" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="575.8" y="211.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">+1.5</text>
+<text x="352" y="242.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">2022</text>
+<rect x="474" y="228.5" width="52.8" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="469" y="242.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="end">−1.8</text>
+<text x="352" y="273.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Strong baht</text>
+<rect x="512.1" y="259.5" width="14.7" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="507.1" y="273.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="end">−0.5</text>
+<line x1="526.8" y1="162" x2="526.8" y2="282" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<line x1="352" y1="253" x2="608" y2="253" stroke="#485e73" stroke-width="1" stroke-dasharray="3 4" stroke-linecap="round"/>
+<text x="352" y="310" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Helped twice, hurt twice.</text>
+<rect x="640" y="112" width="288" height="212" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="656" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">USD cash</text>
+<text x="656" y="180.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">2008</text>
+<rect x="826" y="166.5" width="16" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="847" y="180.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">+0.1</text>
+<text x="656" y="211.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">COVID-19</text>
+<rect x="826" y="197.5" width="32" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="863" y="211.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">+0.2</text>
+<text x="656" y="242.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">2022</text>
+<rect x="826" y="228.5" width="48" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="879" y="242.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">+0.3</text>
+<text x="656" y="273.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Strong baht</text>
+<rect x="786" y="259.5" width="40" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="781" y="273.5" font-size="14" fill="#17283a" font-weight="650" text-anchor="end">−0.3</text>
+<line x1="826" y1="162" x2="826" y2="282" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<line x1="656" y1="253" x2="912" y2="253" stroke="#485e73" stroke-width="1" stroke-dasharray="3 4" stroke-linecap="round"/>
+<text x="656" y="310" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Hurts only in the invented crisis.</text>
+<text x="32" y="354" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">In the real crises the dollar rose and helped. In this one it falls and adds to the loss.</text>
+<text x="32" y="378" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Each chart has its own scale.</text>
+</svg>

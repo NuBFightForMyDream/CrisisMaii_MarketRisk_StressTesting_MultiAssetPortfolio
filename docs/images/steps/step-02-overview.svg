@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">How much does the portfolio gain or lose each day?</title>
+<desc id="description">Three steps from prices to baht: find what each asset earned in baht, turn it into daily money gained or lost, and see which asset carries the most risk.</desc>
+<rect x="0.5" y="0.5" width="959" height="319" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 02</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">How much does the portfolio gain or lose each day?</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Three steps from prices to baht:</text>
+<rect x="32" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="129.3" cy="164" r="24" fill="#2458bf"/>
+<text x="129.3" y="172" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">$</text>
+<line x1="159.3" y1="164" x2="187.3" y2="164" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M181.6 160L187.3 164L181.6 168" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="217.3" cy="164" r="24" fill="#08776c"/>
+<text x="217.3" y="172" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">฿</text>
+<text x="48" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">02.1  Returns in THB</text>
+<text x="48" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">What did each asset</text>
+<text x="48" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">earn in baht?</text>
+<line x1="319.7" y1="207" x2="333.7" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M327.9 203L333.7 207L327.9 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="338.7" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="389" y="148" width="19.1" height="16" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="416.1" y="164" width="19.1" height="12.8" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="443.3" y="138.4" width="19.1" height="25.6" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="470.4" y="164" width="19.1" height="28.8" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="497.6" y="154.4" width="19.1" height="9.6" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="524.7" y="144.8" width="19.1" height="19.2" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="551.9" y="164" width="19.1" height="19.2" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<line x1="385" y1="164" x2="575" y2="164" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="354.7" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">02.2  Daily P&amp;L</text>
+<text x="354.7" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">How much money</text>
+<text x="354.7" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">is that each day?</text>
+<line x1="626.3" y1="207" x2="640.3" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M634.6 203L640.3 207L634.6 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="645.3" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="691.7" y="134" width="65" height="26" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="758.2" y="134" width="46" height="26" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="805.7" y="134" width="46" height="26" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="853.2" y="134" width="17.5" height="26" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="872.2" y="134" width="8" height="26" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="691.7" y="167" width="98.2" height="26" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="791.4" y="167" width="68.1" height="26" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="861" y="167" width="6" height="26" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="868.5" y="167" width="9.8" height="26" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="879.8" y="167" width="0.4" height="26" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="661.3" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">02.3  Risk by asset</text>
+<text x="661.3" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Which asset carries</text>
+<text x="661.3" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">the most risk?</text>
+</svg>

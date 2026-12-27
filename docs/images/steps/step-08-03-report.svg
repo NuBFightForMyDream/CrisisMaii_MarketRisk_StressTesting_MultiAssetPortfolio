@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">One Excel file that answers six questions</title>
+<desc id="description">risk_report.xlsx has six sheets: var_estimates, crisis_results, backtest_results, correlation_results, scenario_results and hedge_results. Each answers one question about the portfolio.</desc>
+<rect x="0.5" y="0.5" width="959" height="419" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 08.3</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">One Excel file that answers six questions</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">risk_report.xlsx has six sheets. Each one answers a question:</text>
+<rect x="32" y="112" width="288" height="138" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<path d="M92 180L92 179.5L94.8 179.3L97.6 179L100.4 178.7L103.2 178.4L106 177.9L108.8 177.3L111.6 176.6L114.4 175.7L117.2 174.7L120 173.5L122.8 172.1L125.6 170.5L128.4 168.7L131.2 166.7L134 164.4L136.8 162L139.6 159.4L142.4 156.6L145.2 153.8L148 150.9L150.8 148L153.6 145.1L156.4 142.4L159.2 139.9L162 137.6L164.8 135.7L167.6 134.1L170.4 133L173.2 132.2L176 132L178.8 132.2L181.6 133L184.4 134.1L187.2 135.7L190 137.6L192.8 139.9L195.6 142.4L198.4 145.1L201.2 148L204 150.9L206.8 153.8L209.6 156.6L212.4 159.4L215.2 162L218 164.4L220.8 166.7L223.6 168.7L226.4 170.5L229.2 172.1L232 173.5L234.8 174.7L237.6 175.7L240.4 176.6L243.2 177.3L246 177.9L248.8 178.4L251.6 178.7L254.4 179L257.2 179.3L260 179.5L260 180Z" fill="#dbe7fd"/>
+<path d="M92 180L92 179.5L94.8 179.3L97.6 179L100.4 178.7L103.2 178.4L106 177.9L108.8 177.3L111.6 176.6L114.4 175.7L117.2 174.7L120 173.5L122.8 172.1L125.6 170.5L128.4 168.7L128.4 180Z" fill="#a83b40"/>
+<path d="M92 179.5L94.8 179.3L97.6 179L100.4 178.7L103.2 178.4L106 177.9L108.8 177.3L111.6 176.6L114.4 175.7L117.2 174.7L120 173.5L122.8 172.1L125.6 170.5L128.4 168.7L131.2 166.7L134 164.4L136.8 162L139.6 159.4L142.4 156.6L145.2 153.8L148 150.9L150.8 148L153.6 145.1L156.4 142.4L159.2 139.9L162 137.6L164.8 135.7L167.6 134.1L170.4 133L173.2 132.2L176 132L178.8 132.2L181.6 133L184.4 134.1L187.2 135.7L190 137.6L192.8 139.9L195.6 142.4L198.4 145.1L201.2 148L204 150.9L206.8 153.8L209.6 156.6L212.4 159.4L215.2 162L218 164.4L220.8 166.7L223.6 168.7L226.4 170.5L229.2 172.1L232 173.5L234.8 174.7L237.6 175.7L240.4 176.6L243.2 177.3L246 177.9L248.8 178.4L251.6 178.7L254.4 179L257.2 179.3L260 179.5" fill="none" stroke="#2458bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="92" y1="180" x2="260" y2="180" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="176" y="208" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">How much on a bad day?</text>
+<text x="176" y="231" font-size="14" fill="#2458bf" font-weight="400" text-anchor="middle">Sheet: var_estimates</text>
+<rect x="336" y="112" width="288" height="138" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="396" y1="130" x2="564" y2="130" stroke="#aebdcc" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+<path d="M396 130L411.3 133.1L426.5 132.2L441.8 138.8L457.1 147.6L472.4 145L487.6 158.6L502.9 169.6L518.2 160.8L533.5 155.5L548.7 157.3L564 152" fill="none" stroke="#2458bf" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="502.9" cy="169.6" r="6" fill="#a83b40" stroke="#ffffff" stroke-width="1.5"/>
+<text x="480" y="208" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">What if the past repeats?</text>
+<text x="480" y="231" font-size="14" fill="#2458bf" font-weight="400" text-anchor="middle">Sheet: crisis_results</text>
+<rect x="640" y="112" width="288" height="138" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="722" y="132" width="124" height="44" rx="22" fill="#17283a" stroke="none" stroke-width="1"/>
+<circle cx="746" cy="154" r="15" fill="#2fb39a"/>
+<circle cx="784" cy="154" r="15" fill="#f0b429"/>
+<circle cx="822" cy="154" r="15" fill="#e0656b"/>
+<text x="784" y="208" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">Can we trust VaR?</text>
+<text x="784" y="231" font-size="14" fill="#2458bf" font-weight="400" text-anchor="middle">Sheet: backtest_results</text>
+<rect x="32" y="262" width="288" height="138" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="110" y="276" width="56" height="56" rx="4" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<path d="M138.5 298.3h0M132.4 300.3h0M149.3 297.9h0M157 312.8h0M138.8 312.5h0M128.5 307.2h0M140.7 298.7h0M148.5 322.3h0M140.5 311.3h0M131.7 288.8h0M135.3 327.9h0M141.8 307.2h0M123.7 316.6h0M130.4 305h0M132.8 303.7h0M160.4 311.5h0M128.2 308h0M151.3 311.2h0M155.5 318.1h0M125.4 305.9h0M127.5 312.5h0M143.5 294.7h0" stroke="#2458bf" stroke-width="4.5" stroke-linecap="round" opacity="0.8"/>
+<rect x="186" y="276" width="56" height="56" rx="4" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<path d="M215.4 305.2h0M230.4 288.5h0M211.1 296.4h0M203 310.9h0M222 298.1h0M207 306.4h0M207.4 313.7h0M201.5 302.8h0M207.3 299.7h0M218.6 302.6h0M222.1 295.7h0M215.6 313.9h0M214.9 296.2h0M219.9 291.5h0M232.1 287.1h0M238 298.2h0M211.1 326.5h0M224 295.7h0M234.6 291.5h0M197.7 326.5h0M211.9 300.5h0M207.8 307.1h0" stroke="#a83b40" stroke-width="4.5" stroke-linecap="round" opacity="0.8"/>
+<text x="176" y="358" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">Do assets fall together?</text>
+<text x="176" y="381" font-size="14" fill="#2458bf" font-weight="400" text-anchor="middle">Sheet: correlation_results</text>
+<rect x="336" y="262" width="288" height="138" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="396" y1="299.8" x2="564" y2="299.8" stroke="#a83b40" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<path d="M396 328L404.4 327.7L412.8 327.1L421.2 326.2L429.6 325L438 323.6L446.4 322.1L454.8 320.3L463.2 318.3L471.6 316.2L480 313.8L488.4 311.4L496.8 308.7L505.2 305.9L513.6 302.9L522 299.8L530.4 296.5L538.8 293.1L547.2 289.5L555.6 285.8L564 282" fill="none" stroke="#2458bf" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="522" cy="299.8" r="6" fill="#a83b40" stroke="#ffffff" stroke-width="1.5"/>
+<text x="480" y="358" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">What if it is different?</text>
+<text x="480" y="381" font-size="14" fill="#2458bf" font-weight="400" text-anchor="middle">Sheet: scenario_results</text>
+<rect x="640" y="262" width="288" height="138" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="702" y="298.8" width="20" height="31.2" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="726" y="304" width="20" height="26" rx="2" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<rect x="750" y="303.5" width="20" height="26.5" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="798" y="291" width="20" height="39" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="822" y="286.3" width="20" height="43.7" rx="2" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<rect x="846" y="280.6" width="20" height="49.4" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<line x1="700" y1="330" x2="868" y2="330" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="784" y="358" font-size="16" fill="#17283a" font-weight="700" text-anchor="middle">Does locking USD help?</text>
+<text x="784" y="381" font-size="14" fill="#2458bf" font-weight="400" text-anchor="middle">Sheet: hedge_results</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">What would 2008, COVID-19 and 2022 cost today?</title>
+<desc id="description">Put today’s portfolio through three old crises: find how far it falls, which assets caused the loss, and which crisis was the deepest and fastest.</desc>
+<rect x="0.5" y="0.5" width="959" height="319" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 05</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">What would 2008, COVID-19 and 2022 cost today?</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Put today’s portfolio through three old crises:</text>
+<rect x="32" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="78.3" y1="136" x2="268.3" y2="136" stroke="#aebdcc" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+<path d="M78.3 136L95.6 139.6L112.9 138.6L130.2 146.4L147.4 156.8L164.7 153.7L182 169.8L199.2 182.8L216.5 172.4L233.8 166.2L251.1 168.2L268.3 162" fill="none" stroke="#2458bf" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="199.2" cy="182.8" r="6" fill="#a83b40" stroke="#ffffff" stroke-width="1.5"/>
+<text x="48" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">05.1  Replay</text>
+<text x="48" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">How far would the</text>
+<text x="48" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">portfolio fall?</text>
+<line x1="319.7" y1="207" x2="333.7" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M327.9 203L333.7 207L327.9 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="338.7" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="388.8" y="133.5" width="148.2" height="9.8" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="445.1" y="146.3" width="91.9" height="9.8" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="537" y="159.1" width="17.8" height="9.8" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="522.2" y="171.9" width="14.8" height="9.8" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="537" y="184.7" width="7.4" height="9.8" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<line x1="537" y1="132" x2="537" y2="196" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="354.7" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">05.2  Loss by asset</text>
+<text x="354.7" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Which assets caused</text>
+<text x="354.7" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">the loss?</text>
+<line x1="626.3" y1="207" x2="640.3" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M634.6 203L640.3 207L634.6 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="645.3" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="691.7" y1="136" x2="881.7" y2="136" stroke="#aebdcc" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+<path d="M691.7 136L718.8 144.4L746 147.2L773.1 166.8L800.2 186.4L827.4 175.2L854.5 178L881.7 169.6" fill="none" stroke="#a83b40" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.7 136L718.8 141.6L746 158.4L773.1 169.6L800.2 152.8L827.4 150L854.5 144.4L881.7 142.7" fill="none" stroke="#2458bf" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.7 136L718.8 137.1L746 141.6L773.1 139.9L800.2 146.1L827.4 143.8L854.5 147.2L881.7 145" fill="none" stroke="#08776c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="661.3" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">05.3  Plot</text>
+<text x="661.3" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Which crisis was the</text>
+<text x="661.3" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">deepest and fastest?</text>
+</svg>

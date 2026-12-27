@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Are the prices correct and on one calendar?</title>
+<desc id="description">Three steps to one clean price table: download the prices and the dollar rate, check whether anything looks wrong, and fill the days when a market was closed.</desc>
+<rect x="0.5" y="0.5" width="959" height="319" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 01</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Are the prices correct and on one calendar?</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Three steps to one clean price table:</text>
+<rect x="32" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="80.3" y="133" width="34" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="118.3" y="133" width="34" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="156.3" y="133" width="34" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="194.3" y="133" width="34" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="232.3" y="133" width="34" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="80.3" y="149" width="34" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="118.3" y="149" width="34" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="156.3" y="149" width="34" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="194.3" y="149" width="34" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="232.3" y="149" width="34" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="80.3" y="165" width="34" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="118.3" y="165" width="34" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="156.3" y="165" width="34" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="194.3" y="165" width="34" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="232.3" y="165" width="34" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<rect x="80.3" y="181" width="34" height="12" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<rect x="118.3" y="181" width="34" height="12" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="156.3" y="181" width="34" height="12" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="194.3" y="181" width="34" height="12" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<rect x="232.3" y="181" width="34" height="12" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="48" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">01.1  Download</text>
+<text x="48" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Get the prices and</text>
+<text x="48" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">the dollar rate</text>
+<line x1="319.7" y1="207" x2="333.7" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M327.9 203L333.7 207L327.9 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="338.7" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<line x1="385" y1="152.5" x2="575" y2="152.5" stroke="#aebdcc" stroke-width="1" stroke-linecap="round"/>
+<path d="M385 149.3L398.6 157.3L412.1 149.3L425.7 155.7L439.3 146.1L452.9 155.7L466.4 149.3L480 184.5L493.6 141.3L507.1 158.9L520.7 147.7L534.3 155.7L547.9 149.3L561.4 157.3L575 149.3" fill="none" stroke="#2458bf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480" cy="184.5" r="9" fill="none" stroke="#a83b40" stroke-width="2"/>
+<text x="354.7" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">01.2  Check</text>
+<text x="354.7" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Does anything</text>
+<text x="354.7" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">look wrong?</text>
+<line x1="626.3" y1="207" x2="640.3" y2="207" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M634.6 203L640.3 207L634.6 211" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="645.3" y="114" width="282.7" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="694.7" y="151.2" width="32" height="32" rx="4" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<rect x="732.7" y="151.2" width="32" height="32" rx="4" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<rect x="770.7" y="151.2" width="32" height="32" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="808.7" y="151.2" width="32" height="32" rx="4" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<rect x="846.7" y="151.2" width="32" height="32" rx="4" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<path d="M748.7 147.2q19 -16 35 -3" fill="none" stroke="#08776c" stroke-width="2.2"/>
+<path d="M776.7 141.2L783.7 145.2L781.7 137.2" fill="none" stroke="#08776c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="661.3" y="226" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">01.3  Align</text>
+<text x="661.3" y="252" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Fill the days when a</text>
+<text x="661.3" y="274" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">market was closed</text>
+</svg>

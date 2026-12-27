@@ -13,6 +13,7 @@ Values live in [src/config.py](../src/config.py). This page records the reasons.
 | D5 | Crisis windows | See `CRISES` in `src/config.py` | Proposed |
 | D6 | Interest rate sources for the FX forward | BOT and FRED | Not verified |
 | D7 | USD/THB source | ECB reference rates (THB per EUR divided by USD per EUR) instead of `THB=X` | Proposed |
+| D8 | Bitcoin in notebook 09 | 0%, 5% and 10%, taken evenly from the other assets | Proposed |
 
 ## Known limitations
 
@@ -21,6 +22,7 @@ Values live in [src/config.py](../src/config.py). This page records the reasons.
 - US markets close after Thailand, so same-day correlations between them are understated.
 - US bonds stand in for Thai bonds, whose price history is hard to find for free.
 - USD cash earns only the currency return; interest is ignored.
+- Yahoo `BTC-USD` starts on 17 September 2014, so notebook 09 cannot test the 2008 crisis.
 
 ## References to read before citing
 

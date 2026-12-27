@@ -25,6 +25,10 @@ Tick a step when every box in its notebook's completion checklist is met. Each p
 - [ ] [Step 06: Custom Scenarios](notebooks/06_custom_scenarios.ipynb)
 - [ ] [Step 08: FX Hedging & Recommendation](notebooks/08_hedging.ipynb)
 
+## Extra (optional)
+
+- [ ] [Step 09: What If: Bitcoin](notebooks/09_bitcoin.ipynb)
+
 ## Final
 
 - [ ] README updated with real results

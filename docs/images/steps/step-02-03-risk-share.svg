@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="406" viewBox="0 0 960 406" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Share of the money is not share of the risk</title>
+<desc id="description">Money: Thai stocks 35%, US stocks 25%, US bonds 25%, gold 10%, USD cash 5%. Risk: 53%, 37%, 4%, 6% and 1%, rounded. Stocks are 60% of the money but about 90% of the risk.</desc>
+<rect x="0.5" y="0.5" width="959" height="405" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 02.3</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Share of the money is not share of the risk</text>
+<rect x="32" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="58" cy="110" r="12" fill="#2458bf"/>
+<text x="58" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="78" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Share of the money</text>
+<text x="48" y="154.8" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Thai stocks</text>
+<rect x="126" y="140.8" width="87.2" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="219.2" y="154.8" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">35%</text>
+<text x="48" y="186.4" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US stocks</text>
+<rect x="126" y="172.4" width="62.3" height="18" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="194.3" y="186.4" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">25%</text>
+<text x="48" y="218" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US bonds</text>
+<rect x="126" y="204" width="62.3" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="194.3" y="218" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">25%</text>
+<text x="48" y="249.6" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Gold</text>
+<rect x="126" y="235.6" width="24.9" height="18" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<text x="156.9" y="249.6" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">10%</text>
+<text x="48" y="281.2" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">USD cash</text>
+<rect x="126" y="267.2" width="12.5" height="18" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="144.5" y="281.2" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">5%</text>
+<line x1="126" y1="136" x2="126" y2="290" stroke="#aebdcc" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Percent of the portfolio</text>
+<rect x="336" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="362" cy="110" r="12" fill="#2458bf"/>
+<text x="362" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="382" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">How much each one swings</text>
+<text x="352" y="154.8" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Thai stocks</text>
+<rect x="430" y="140.8" width="120.8" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="556.8" y="154.8" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">18%</text>
+<text x="352" y="186.4" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US stocks</text>
+<rect x="430" y="172.4" width="130" height="18" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="566" y="186.4" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">20%</text>
+<text x="352" y="218" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US bonds</text>
+<rect x="430" y="204" width="60.7" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="496.7" y="218" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">9%</text>
+<text x="352" y="249.6" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Gold</text>
+<rect x="430" y="235.6" width="118.8" height="18" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<text x="554.8" y="249.6" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">18%</text>
+<text x="352" y="281.2" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">USD cash</text>
+<rect x="430" y="267.2" width="39.6" height="18" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="475.6" y="281.2" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">6%</text>
+<line x1="430" y1="136" x2="430" y2="290" stroke="#aebdcc" stroke-width="1" stroke-linecap="round"/>
+<text x="352" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Yearly volatility in baht</text>
+<rect x="640" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="666" cy="110" r="12" fill="#2458bf"/>
+<text x="666" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="686" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Share of the risk</text>
+<text x="656" y="154.8" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Thai stocks</text>
+<rect x="734" y="140.8" width="132" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="872" y="154.8" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">53%</text>
+<text x="656" y="186.4" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US stocks</text>
+<rect x="734" y="172.4" width="92.2" height="18" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="832.2" y="186.4" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">37%</text>
+<text x="656" y="218" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US bonds</text>
+<rect x="734" y="204" width="10" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="750" y="218" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">4%</text>
+<text x="656" y="249.6" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Gold</text>
+<rect x="734" y="235.6" width="14.9" height="18" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<text x="754.9" y="249.6" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">6%</text>
+<text x="656" y="281.2" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">USD cash</text>
+<rect x="734" y="267.2" width="2.5" height="18" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="742.5" y="281.2" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">1%</text>
+<line x1="734" y1="136" x2="734" y2="290" stroke="#aebdcc" stroke-width="1" stroke-linecap="round"/>
+<text x="656" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Percent of portfolio variance</text>
+<text x="32" y="362" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Stocks are 60% of the money but about 90% of the risk.</text>
+<text x="32" y="386" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Gold swings as much as stocks, but it adds little risk because it is small and moves differently from them.</text>
+</svg>

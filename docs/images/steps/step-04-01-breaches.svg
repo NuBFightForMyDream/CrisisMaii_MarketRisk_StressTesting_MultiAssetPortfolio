@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="406" viewBox="0 0 960 406" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">A breach is a day that lost more than VaR</title>
+<desc id="description">On 11 February 2020 the loss of THB 0.36M stayed within the VaR of 0.69M. On 24 February the loss of 0.86M passed it, so that day is a breach. From 3 February to 20 March 2020 there were 9 breaches of historical VaR.</desc>
+<rect x="0.5" y="0.5" width="959" height="405" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 04.1</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">A breach is a day that lost more than VaR</text>
+<rect x="32" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="58" cy="110" r="12" fill="#2458bf"/>
+<text x="58" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="78" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">VaR held</text>
+<line x1="48" y1="150" x2="304" y2="150" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<rect x="142" y="150" width="68" height="35.4" rx="3" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<line x1="48" y1="218" x2="304" y2="218" stroke="#a83b40" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/>
+<text x="48" y="211" font-size="14" fill="#a83b40" font-weight="700" text-anchor="start">VaR</text>
+<text x="304" y="211" font-size="14" fill="#a83b40" font-weight="700" text-anchor="end">0.69</text>
+<text x="176" y="202.4" font-size="14" fill="#17283a" font-weight="700" text-anchor="middle">lost 0.36</text>
+<text x="48" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">11 February 2020: the loss stayed</text>
+<text x="48" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">above the line.</text>
+<rect x="336" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="362" cy="110" r="12" fill="#2458bf"/>
+<text x="362" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="382" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">VaR broke: one breach</text>
+<line x1="352" y1="150" x2="608" y2="150" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<rect x="446" y="150" width="68" height="84" rx="3" fill="#a83b40" stroke="none" stroke-width="1"/>
+<line x1="352" y1="218" x2="608" y2="218" stroke="#a83b40" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/>
+<text x="352" y="211" font-size="14" fill="#a83b40" font-weight="700" text-anchor="start">VaR</text>
+<text x="608" y="211" font-size="14" fill="#a83b40" font-weight="700" text-anchor="end">0.69</text>
+<text x="480" y="251" font-size="14" fill="#a83b40" font-weight="700" text-anchor="middle">lost 0.86</text>
+<text x="352" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">24 February 2020: the loss went</text>
+<text x="352" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">past the line.</text>
+<rect x="640" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="666" cy="110" r="12" fill="#2458bf"/>
+<text x="666" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="686" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Do this for every day</text>
+<path d="M659.7 183.7V191.9M667 183.7V177.9M674.3 183.7V178M681.6 183.7V176M688.9 183.7V177.8M696.2 183.7V179.9M703.5 183.7V188.9M710.9 183.7V182.3M718.2 183.7V184.3M725.5 183.7V180.7M732.8 183.7V183.5M740.1 183.7V170.3M747.4 183.7V184.5M754.7 183.7V181.4M762.1 183.7V178.1M805.9 183.7V172.5M813.3 183.7V165.6M820.6 183.7V175.1M827.9 183.7V179.8M835.2 183.7V199.2M849.8 183.7V174.5M871.8 183.7V148M886.4 183.7V175.4M893.7 183.7V211.4M901 183.7V177M908.3 183.7V139.1" stroke="#aebdcc" stroke-width="5.314285714285714" fill="none"/><path d="M769.4 183.7V196.1M776.7 183.7V203.5M784 183.7V201.4M791.3 183.7V200.8M798.6 183.7V208.7M842.5 183.7V246.4M857.1 183.7V216.7M864.5 183.7V268.5M879.1 183.7V229.9" stroke="#a83b40" stroke-width="5.314285714285714" fill="none"/>
+<line x1="656" y1="183.7" x2="912" y2="183.7" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<path d="M659.7 193.7L667 193.7L674.3 193.7L681.6 193.7L688.9 193.7L696.2 193.7L703.5 193.7L710.9 193.7L718.2 193.7L725.5 193.7L732.8 193.7L740.1 193.7L747.4 193.7L754.7 193.7L762.1 193.7L769.4 193.7L776.7 194.8L784 195.5L791.3 195.8L798.6 198.5L805.9 201.1L813.3 201.1L820.6 201.1L827.9 201.1L835.2 201.1L842.5 201.1L849.8 202.5L857.1 202.5L864.5 206.2L871.8 212.8L879.1 212.8L886.4 223.4L893.7 223.4L901 223.4L908.3 223.4" fill="none" stroke="#17283a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="656" y="221.7" font-size="14" fill="#17283a" font-weight="700" text-anchor="start">− VaR</text>
+<text x="656" y="271" font-size="14" fill="#a83b40" font-weight="700" text-anchor="start">9 red days</text>
+<text x="656" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">3 Feb to 20 Mar 2020, historical VaR.</text>
+<text x="656" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Red days are breaches.</text>
+<text x="32" y="362" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">VaR at 99% should break about 1 day in 100: about 47 times in 4,680 days.</text>
+<text x="32" y="386" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Amounts in THB million.</text>
+</svg>

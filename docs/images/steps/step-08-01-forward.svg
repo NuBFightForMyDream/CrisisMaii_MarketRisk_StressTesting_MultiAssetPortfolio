@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="354" viewBox="0 0 960 354" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Why is the locked rate 33.79 and not 34.00?</title>
+<desc id="description">One USD kept at 4% a year becomes 1.0100 USD in three months. Changed to 34.00 THB at 1.5% it becomes 34.1275 THB. Both must be worth the same, so the forward rate is 33.79 THB per USD, 0.21 THB below spot. Rates are examples.</desc>
+<rect x="0.5" y="0.5" width="959" height="353" rx="12" fill="#ffffff" stroke="#d3dee8"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 08.1</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Why is the locked rate 33.79 and not 34.00?</text>
+<text x="32" y="98" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Take 1 USD today. Hold it for three months in either currency:</text>
+<rect x="32" y="114" width="560" height="68" rx="8" fill="#eaf1ff" stroke="none"/>
+<text x="48" y="141" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">Keep it in USD</text>
+<text x="48" y="167" font-size="20" fill="#17283a" font-weight="700" text-anchor="start">1 USD</text>
+<text x="286" y="148" font-size="15" fill="#485e73" font-weight="400" text-anchor="middle">earns 4% a year</text>
+<path d="M210 160H362m-6 -6 6 6-6 6" stroke="#485e73" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="392" y="141" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">After 3 months</text>
+<text x="392" y="167" font-size="20" fill="#17283a" font-weight="700" text-anchor="start">1.0100 USD</text>
+<rect x="32" y="196" width="560" height="68" rx="8" fill="#eaf1ff" stroke="none"/>
+<text x="48" y="223" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">Change it to THB</text>
+<text x="48" y="249" font-size="20" fill="#17283a" font-weight="700" text-anchor="start">34.00 THB</text>
+<text x="286" y="230" font-size="15" fill="#485e73" font-weight="400" text-anchor="middle">earns 1.5% a year</text>
+<path d="M210 242H362m-6 -6 6 6-6 6" stroke="#485e73" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="392" y="223" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">After 3 months</text>
+<text x="392" y="249" font-size="20" fill="#17283a" font-weight="700" text-anchor="start">34.1275 THB</text>
+<path d="M604 116q12 0 12 14v46q0 13 12 13q-12 0-12 13v46q0 14-12 14" fill="none" stroke="#485e73" stroke-width="2"/>
+<rect x="644" y="114" width="284" height="150" rx="8" fill="#e7f5f1" stroke="none"/>
+<text x="660" y="142" font-size="15" fill="#08776c" font-weight="700" text-anchor="start">Both must be worth the same</text>
+<text x="660" y="174" font-size="18" fill="#17283a" font-weight="400" text-anchor="start">34.1275 ÷ 1.0100</text>
+<text x="660" y="210" font-size="22" fill="#17283a" font-weight="700" text-anchor="start">= 33.79 THB per USD</text>
+<text x="660" y="242" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">This is the forward rate</text>
+<line x1="32" y1="284" x2="928" y2="284" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="311" font-size="16" fill="#17283a" font-weight="650" text-anchor="start">What it means: sell USD forward and you get 0.21 THB less per dollar than today’s 34.00.</text>
+<text x="32" y="335" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">That gap is the cost of the hedge. Interest rates here are examples.</text>
+</svg>

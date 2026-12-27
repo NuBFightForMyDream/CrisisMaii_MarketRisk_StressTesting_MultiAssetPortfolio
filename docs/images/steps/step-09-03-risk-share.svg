@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">5% of the money, 20% of the risk</title>
+<desc id="description">Risk shares since September 2014. With no bitcoin: Thai stocks 43%, US stocks 41%, US bonds 8%, gold 7%, USD cash 1%. With 5% in bitcoin it carries 20% of the risk. With 10% it carries 47%, more than any other asset.</desc>
+<rect x="0.5" y="0.5" width="959" height="413" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 09.3</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">5% of the money, 20% of the risk</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Share of portfolio risk, since September 2014.</text>
+<rect x="32" y="112" width="288" height="252" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="48" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">No bitcoin</text>
+<text x="48" y="178.7" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Thai stocks</text>
+<rect x="126" y="164.7" width="113" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="245" y="178.7" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">43%</text>
+<text x="48" y="206" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US stocks</text>
+<rect x="126" y="192" width="107.4" height="18" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="239.4" y="206" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">41%</text>
+<text x="48" y="233.3" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US bonds</text>
+<rect x="126" y="219.3" width="21.9" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="153.9" y="233.3" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">8%</text>
+<text x="48" y="260.7" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Gold</text>
+<rect x="126" y="246.7" width="18.5" height="18" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<text x="150.5" y="260.7" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">7%</text>
+<text x="48" y="288" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">USD cash</text>
+<rect x="126" y="274" width="2.9" height="18" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="134.9" y="288" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">1%</text>
+<text x="48" y="315.3" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Bitcoin</text>
+<rect x="126" y="301.3" width="1.5" height="18" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="133.5" y="315.3" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">0%</text>
+<line x1="126" y1="162" x2="126" y2="322" stroke="#aebdcc" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="350" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Thai and US stocks carry most of it.</text>
+<rect x="336" y="112" width="288" height="252" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="352" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">5% in bitcoin</text>
+<text x="352" y="178.7" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Thai stocks</text>
+<rect x="430" y="164.7" width="85.5" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="521.5" y="178.7" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">32%</text>
+<text x="352" y="206" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US stocks</text>
+<rect x="430" y="192" width="90.6" height="18" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="526.6" y="206" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">34%</text>
+<text x="352" y="233.3" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US bonds</text>
+<rect x="430" y="219.3" width="16.6" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="452.6" y="233.3" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">6%</text>
+<text x="352" y="260.7" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Gold</text>
+<rect x="430" y="246.7" width="15.6" height="18" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<text x="451.6" y="260.7" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">6%</text>
+<text x="352" y="288" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">USD cash</text>
+<rect x="430" y="274" width="2.4" height="18" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="438.4" y="288" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">1%</text>
+<text x="352" y="315.3" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Bitcoin</text>
+<rect x="430" y="301.3" width="53.6" height="18" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="489.6" y="315.3" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">20%</text>
+<line x1="430" y1="162" x2="430" y2="322" stroke="#aebdcc" stroke-width="1" stroke-linecap="round"/>
+<text x="352" y="350" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Bitcoin already carries a fifth.</text>
+<rect x="640" y="112" width="288" height="252" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="656" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">10% in bitcoin</text>
+<text x="656" y="178.7" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Thai stocks</text>
+<rect x="734" y="164.7" width="54.1" height="18" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="794.1" y="178.7" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">20%</text>
+<text x="656" y="206" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US stocks</text>
+<rect x="734" y="192" width="63.4" height="18" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="803.4" y="206" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">24%</text>
+<text x="656" y="233.3" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">US bonds</text>
+<rect x="734" y="219.3" width="10.6" height="18" rx="2" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="750.6" y="233.3" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">4%</text>
+<text x="656" y="260.7" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Gold</text>
+<rect x="734" y="246.7" width="10.8" height="18" rx="2" fill="#b07908" stroke="none" stroke-width="1"/>
+<text x="750.8" y="260.7" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">4%</text>
+<text x="656" y="288" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">USD cash</text>
+<rect x="734" y="274" width="1.6" height="18" rx="2" fill="#6b7f93" stroke="none" stroke-width="1"/>
+<text x="741.6" y="288" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">1%</text>
+<text x="656" y="315.3" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Bitcoin</text>
+<rect x="734" y="301.3" width="124.1" height="18" rx="2" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="864.1" y="315.3" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">47%</text>
+<line x1="734" y1="162" x2="734" y2="322" stroke="#aebdcc" stroke-width="1" stroke-linecap="round"/>
+<text x="656" y="350" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Bitcoin is now the largest risk.</text>
+<text x="32" y="394" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">At 10% of the money, bitcoin carries almost half of the risk.</text>
+</svg>

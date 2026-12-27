@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">How bad must it get to lose THB 30M?</title>
+<desc id="description">Scale the strong baht shocks in steps of 0.05. The loss first passes THB 30M at 2.25 times, when stocks fall 45%, the dollar falls 11% and the loss is THB 30.6M.</desc>
+<rect x="0.5" y="0.5" width="959" height="381" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 06.3</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">How bad must it get to lose THB 30M?</text>
+<rect x="32" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="58" cy="110" r="12" fill="#2458bf"/>
+<text x="58" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="78" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Make it a bit worse</text>
+<line x1="48" y1="159.1" x2="304" y2="159.1" stroke="#a83b40" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<text x="48" y="152.1" font-size="14" fill="#a83b40" font-weight="700" text-anchor="start">Limit: 30M</text>
+<line x1="48" y1="252" x2="304" y2="252" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<path d="M56 227.5L64 224.6L72 221.7L80 218.9L88 216L96 213.1L104 210.3L112 207.4L120 204.6L128 201.7L136 198.9L144 196.1L152 193.2L160 190.4L168 187.6L176 184.7L184 182L192 179.1L200 176.3L208 173.5L216 170.7" fill="none" stroke="#aebdcc" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="56" cy="227.5" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="64" cy="224.6" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="72" cy="221.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="80" cy="218.9" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="88" cy="216" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="96" cy="213.1" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="104" cy="210.3" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="112" cy="207.4" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="120" cy="204.6" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="128" cy="201.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="136" cy="198.9" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="144" cy="196.1" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="152" cy="193.2" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="160" cy="190.4" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="168" cy="187.6" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="176" cy="184.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="184" cy="182" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="192" cy="179.1" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="200" cy="176.3" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="208" cy="173.5" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="216" cy="170.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<text x="216" y="269" font-size="14" fill="#485e73" font-weight="400" text-anchor="middle">2×</text>
+<text x="56" y="269" font-size="14" fill="#485e73" font-weight="400" text-anchor="middle">1×</text>
+<text x="48" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Multiply every shock by 1.05, 1.10,</text>
+<text x="48" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">1.15 and so on.</text>
+<rect x="336" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="362" cy="110" r="12" fill="#2458bf"/>
+<text x="362" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="382" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Stop at the limit</text>
+<line x1="352" y1="159.1" x2="608" y2="159.1" stroke="#a83b40" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/>
+<text x="352" y="152.1" font-size="14" fill="#a83b40" font-weight="700" text-anchor="start">Limit: 30M</text>
+<line x1="352" y1="252" x2="608" y2="252" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<path d="M360 227.5L368 224.6L376 221.7L384 218.9L392 216L400 213.1L408 210.3L416 207.4L424 204.6L432 201.7L440 198.9L448 196.1L456 193.2L464 190.4L472 187.6L480 184.7L488 182L496 179.1L504 176.3L512 173.5L520 170.7L528 167.9L536 165.1L544 162.4L552 159.6L560 156.8" fill="none" stroke="#aebdcc" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="360" cy="227.5" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="368" cy="224.6" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="376" cy="221.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="384" cy="218.9" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="392" cy="216" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="400" cy="213.1" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="408" cy="210.3" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="416" cy="207.4" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="424" cy="204.6" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="432" cy="201.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="440" cy="198.9" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="448" cy="196.1" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="456" cy="193.2" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="464" cy="190.4" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="472" cy="187.6" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="480" cy="184.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="488" cy="182" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="496" cy="179.1" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="504" cy="176.3" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="512" cy="173.5" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="520" cy="170.7" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="528" cy="167.9" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="536" cy="165.1" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="544" cy="162.4" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="552" cy="159.6" r="3.4" fill="#2458bf" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="560" y1="156.8" x2="560" y2="252" stroke="#a83b40" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="round"/>
+<circle cx="560" cy="156.8" r="7" fill="#a83b40" stroke="#ffffff" stroke-width="1.5"/>
+<text x="560" y="269" font-size="14" fill="#a83b40" font-weight="700" text-anchor="middle">2.25×</text>
+<text x="360" y="269" font-size="14" fill="#485e73" font-weight="400" text-anchor="middle">1×</text>
+<text x="352" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">The first step that loses 30M</text>
+<text x="352" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">or more is 2.25×.</text>
+<rect x="640" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="666" cy="110" r="12" fill="#2458bf"/>
+<text x="666" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="686" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Read what that means</text>
+<rect x="656" y="160" width="256" height="38" rx="5" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="666" y="184" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">Stocks</text>
+<text x="799.4" y="184" font-size="16" fill="#485e73" font-weight="650" text-anchor="middle">−20%</text>
+<text x="876.2" y="184" font-size="16" fill="#a83b40" font-weight="700" text-anchor="middle">−45%</text>
+<rect x="656" y="204" width="256" height="38" rx="5" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="666" y="228" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">Dollar</text>
+<text x="799.4" y="228" font-size="16" fill="#485e73" font-weight="650" text-anchor="middle">−5%</text>
+<text x="876.2" y="228" font-size="16" fill="#a83b40" font-weight="700" text-anchor="middle">−11%</text>
+<rect x="656" y="248" width="256" height="38" rx="5" fill="#fcecee" stroke="#d3dee8" stroke-width="1"/>
+<text x="666" y="272" font-size="14" fill="#17283a" font-weight="650" text-anchor="start">Total loss</text>
+<text x="799.4" y="272" font-size="16" fill="#485e73" font-weight="650" text-anchor="middle">13.8M</text>
+<text x="876.2" y="272" font-size="16" fill="#a83b40" font-weight="700" text-anchor="middle">30.6M</text>
+<text x="799.4" y="149" font-size="14" fill="#485e73" font-weight="650" text-anchor="middle">at 1×</text>
+<text x="876.2" y="149" font-size="14" fill="#a83b40" font-weight="700" text-anchor="middle">at 2.25×</text>
+<text x="656" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">The same crisis, 2.25 times as strong.</text>
+<text x="32" y="362" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Now judge it: could stocks fall 45% while the dollar falls 11%?</text>
+</svg>

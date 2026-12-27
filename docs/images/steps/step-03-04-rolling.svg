@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Compare the methods, then repeat for every day</title>
+<desc id="description">VaR and ES in THB million: historical 1.51 and 1.76, parametric 1.16 and 1.33, Monte Carlo normal 1.16 and 1.33, Monte Carlo fat-tailed 1.32 and 1.83. Then a 250-day window slides forward one day at a time and always stops the day before the one it predicts.</desc>
+<rect x="0.5" y="0.5" width="959" height="381" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 03.4</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Compare the methods, then repeat for every day</text>
+<rect x="32" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="58" cy="110" r="12" fill="#2458bf"/>
+<text x="58" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="78" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Four answers, side by side</text>
+<rect x="126" y="135" width="11" height="11" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="141" y="146" font-size="13" fill="#2458bf" font-weight="700" text-anchor="start">VaR</text>
+<rect x="184" y="135" width="11" height="11" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="199" y="146" font-size="13" fill="#a83b40" font-weight="700" text-anchor="start">ES</text>
+<text x="48" y="174.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Historical</text>
+<rect x="126" y="154.8" width="117.2" height="13.7" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="248.2" y="166.7" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.51</text>
+<rect x="126" y="170.5" width="136.6" height="13.7" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="267.6" y="182.3" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.76</text>
+<text x="48" y="209.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">Parametric</text>
+<rect x="126" y="189.8" width="90" height="13.7" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="221" y="201.7" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.16</text>
+<rect x="126" y="205.5" width="103.2" height="13.7" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="234.2" y="217.3" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.33</text>
+<text x="48" y="244.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">MC normal</text>
+<rect x="126" y="224.8" width="90" height="13.7" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="221" y="236.7" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.16</text>
+<rect x="126" y="240.5" width="103.2" height="13.7" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="234.2" y="252.3" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.33</text>
+<text x="48" y="279.5" font-size="14" fill="#17283a" font-weight="400" text-anchor="start">MC fat tail</text>
+<rect x="126" y="259.8" width="102.4" height="13.7" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="233.4" y="271.7" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.32</text>
+<rect x="126" y="275.5" width="142" height="13.7" rx="2" fill="#a83b40" stroke="none" stroke-width="1"/>
+<text x="273" y="287.4" font-size="13" fill="#17283a" font-weight="650" text-anchor="start">1.83</text>
+<text x="48" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">THB million</text>
+<rect x="336" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="362" cy="110" r="12" fill="#2458bf"/>
+<text x="362" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="382" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Slide one day at a time</text>
+<rect x="352" y="138" width="168" height="24.5" rx="4" fill="#c9dafb" stroke="none" stroke-width="1"/>
+<text x="436" y="155.2" font-size="14" fill="#2458bf" font-weight="650" text-anchor="middle">250 days</text>
+<rect x="522" y="138" width="22" height="24.5" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="372" y="172.5" width="168" height="24.5" rx="4" fill="#c9dafb" stroke="none" stroke-width="1"/>
+<text x="456" y="189.8" font-size="14" fill="#2458bf" font-weight="650" text-anchor="middle">250 days</text>
+<rect x="542" y="172.5" width="22" height="24.5" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="392" y="207" width="168" height="24.5" rx="4" fill="#c9dafb" stroke="none" stroke-width="1"/>
+<text x="476" y="224.2" font-size="14" fill="#2458bf" font-weight="650" text-anchor="middle">250 days</text>
+<rect x="562" y="207" width="22" height="24.5" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<rect x="412" y="241.5" width="168" height="24.5" rx="4" fill="#c9dafb" stroke="none" stroke-width="1"/>
+<text x="496" y="258.8" font-size="14" fill="#2458bf" font-weight="650" text-anchor="middle">250 days</text>
+<rect x="582" y="241.5" width="22" height="24.5" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="352" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Blue: the days used.</text>
+<text x="352" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Green: the day being predicted.</text>
+<rect x="640" y="86" width="288" height="246" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<circle cx="666" cy="110" r="12" fill="#2458bf"/>
+<text x="666" y="115" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="686" y="116" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">Never peek at today</text>
+<text x="656" y="154" font-size="14" fill="#08776c" font-weight="700" text-anchor="start">Stops yesterday</text>
+<text x="912" y="154" font-size="14" fill="#08776c" font-weight="700" text-anchor="end">Correct</text>
+<rect x="886" y="162" width="26" height="26" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="899" y="180" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">?</text>
+<rect x="656" y="162" width="218" height="26" rx="4" fill="#c9dafb" stroke="none" stroke-width="2"/>
+<text x="656" y="223" font-size="14" fill="#a83b40" font-weight="700" text-anchor="start">Includes today</text>
+<text x="912" y="223" font-size="14" fill="#a83b40" font-weight="700" text-anchor="end">Cheating</text>
+<rect x="656" y="231" width="218" height="26" rx="4" fill="#fcecee" stroke="none" stroke-width="1"/>
+<rect x="886" y="231" width="26" height="26" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<text x="899" y="249" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">?</text>
+<rect x="656" y="231" width="256" height="26" rx="4" fill="none" stroke="#a83b40" stroke-width="2"/>
+<text x="656" y="298" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">.shift(1) keeps today out of its</text>
+<text x="656" y="318" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">own prediction.</text>
+<text x="32" y="362" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">The result is one VaR for each of 4,680 days, ready to be tested in notebook 04.</text>
+</svg>

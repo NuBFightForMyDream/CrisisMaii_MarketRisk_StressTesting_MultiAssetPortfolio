@@ -1,6 +1,6 @@
 # คู่มือเขียนโค้ด
 
-ทำตามลำดับ **01 → 02 → 03 → 05 → 04 → 07 → 06 → 08** แต่ละข้อมีโค้ดหลัก ตัวเลขไว้เช็ก และส่วนที่ต้องเขียนเอง ถ้ายังไม่เข้าใจว่าทำไปทำไม อ่าน [CrisisMaii_detailed_guide.pdf](CrisisMaii_detailed_guide.pdf) ก่อน
+ทำตามลำดับ **01 → 02 → 03 → 05 → 04 → 07 → 06 → 08** (09 เป็นบทเสริม ทำหลังสุดหรือข้ามได้) แต่ละข้อมีโค้ดหลัก ตัวเลขไว้เช็ก และส่วนที่ต้องเขียนเอง ถ้ายังไม่เข้าใจว่าทำไปทำไม อ่าน [CrisisMaii_detailed_guide.pdf](CrisisMaii_detailed_guide.pdf) ก่อน
 
 **กติกา 4 ข้อ**
 
@@ -449,6 +449,82 @@ with pd.ExcelWriter(config.OUTPUT_DIR / "risk_report.xlsx") as book:
 `example` = 33.79 บาท
 
 **เขียนเอง:** หักต้นทุนล็อกจาก `forward()` แล้วเขียนข้อเสนอ 3 บรรทัด: ทำอะไร แลกกับอะไร เสี่ยงอะไร
+
+---
+
+## 09 What If: Bitcoin (บทเสริม)
+
+**1. เพิ่ม Bitcoin** `join` กับ `aligned` จะเหลือเฉพาะวันที่กองทุนมีราคา เสาร์-อาทิตย์จึงหายไปเอง ส่วน `dropna()` ตัดช่วงก่อน ก.ย. 2014 ที่ยังไม่มีราคา
+
+```python
+import yfinance as yf
+
+bitcoin = yf.download(config.BITCOIN_TICKER, start=config.START_DATE, end=config.END_DATE, auto_adjust=True, threads=False)["Close"].squeeze().rename("bitcoin")
+bitcoin.to_csv(config.RAW_DIR / "bitcoin.csv")
+with_btc = aligned.join(bitcoin).dropna()
+```
+
+**2. ปรับสัดส่วน** ตัวอื่นลดลงเท่ากันเป็นเปอร์เซ็นต์ เพื่อให้มีที่ว่างสำหรับ Bitcoin
+
+```python
+fx_return = with_btc["usd_thb"].pct_change()
+local = with_btc.drop(columns="usd_thb").pct_change()
+local["usd_cash"] = 0.0
+
+returns = local.copy()
+usd = config.USD_ASSETS + ["bitcoin"]
+returns[usd] = (1 + local[usd]).mul(1 + fx_return, axis=0) - 1
+returns = returns.iloc[1:]
+
+
+def mix(share):
+    new = weights * (1 - share)
+    new["bitcoin"] = share
+    return new
+
+
+mixes = pd.DataFrame({f"{s:.0%}": mix(s) for s in config.BITCOIN_SHARES}).loc[returns.columns]
+pnl = returns @ mixes * VALUE
+```
+
+**3. ส่วนแบ่งความเสี่ยง** สูตรเดียวกับ 02
+
+```python
+cov = returns.cov()
+risk = pd.DataFrame({name: w * (cov @ w) / (w @ cov @ w) for name, w in mixes.items()})
+```
+
+**4. VaR เทียบกับวิกฤต** ข้ามวิกฤตที่เกิดก่อนมีราคา Bitcoin
+
+```python
+results = pd.DataFrame({
+    "VaR 99%": -pnl.tail(config.VAR_WINDOW).quantile(1 - config.CONFIDENCE),
+    "worst day": -pnl.min(),
+})
+growth = (1 + returns).cumprod()
+for name, (start, end) in config.CRISES.items():
+    if pd.Timestamp(start) <= growth.index[0]:
+        continue
+    base = growth[growth.index < start].iloc[-1]
+    path = (growth.loc[start:end] / base - 1) @ mixes * VALUE
+    results[name] = -path.min()
+
+results["bitcoin risk share"] = risk.loc["bitcoin"]
+save(results, "bitcoin_results.csv")
+```
+
+**เช็ก** (ล้านบาท)
+
+| Bitcoin | VaR 99% | วันที่แย่สุด | COVID-19 | 2022 | ส่วนแบ่งความเสี่ยง |
+|---|---:|---:|---:|---:|---:|
+| 0% | 1.51 | 5.85 | 15.9 | 4.6 | 0% |
+| 5% | 1.63 | 7.39 | 17.3 | 7.0 | 20% |
+| 10% | 1.62 | 8.92 | 18.7 | 9.4 | 47% |
+
+- `with_btc` มี 3,187 แถว 6 คอลัมน์ เริ่ม 17 ก.ย. 2014
+- VaR แทบไม่ขยับ เพราะวันที่แย่สุดใน 250 วันล่าสุด (4 มี.ค. 2026) Bitcoin ขึ้น 5.5% พอดี
+
+**เขียนเอง:** ลองเอาเงินจากทองอย่างเดียวแทนการลดทุกตัว แล้วดูว่าผลเปลี่ยนแค่ไหน
 
 ---
 

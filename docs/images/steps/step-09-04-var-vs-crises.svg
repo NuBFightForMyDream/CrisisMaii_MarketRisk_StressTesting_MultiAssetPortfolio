@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="426" viewBox="0 0 960 426" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">VaR hardly moves, but the crisis losses grow</title>
+<desc id="description">Loss in THB million with 0%, 5% and 10% in bitcoin. VaR: 1.51, 1.63 and 1.62. COVID-19: 15.9, 17.3 and 18.7. 2022: 4.6, 7.0 and 9.4.</desc>
+<rect x="0.5" y="0.5" width="959" height="425" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 09.4</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">VaR hardly moves, but the crisis losses grow</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Loss in THB million with 0%, 5% and 10% in bitcoin.</text>
+<rect x="32" y="112" width="288" height="240" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="48" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">VaR 99%, last 250 days</text>
+<rect x="63.7" y="188" width="54" height="100" rx="3" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<text x="90.7" y="182" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">1.51</text>
+<text x="90.7" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">0%</text>
+<rect x="149" y="180" width="54" height="108" rx="3" fill="#b79adf" stroke="none" stroke-width="1"/>
+<text x="176" y="174" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">1.63</text>
+<text x="176" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">5%</text>
+<rect x="234.3" y="180.7" width="54" height="107.3" rx="3" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="261.3" y="174.7" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">1.62</text>
+<text x="261.3" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">10%</text>
+<line x1="48" y1="288" x2="304" y2="288" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="338" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Almost the same for all three.</text>
+<rect x="336" y="112" width="288" height="240" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="352" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">COVID-19</text>
+<rect x="367.7" y="196.2" width="54" height="91.8" rx="3" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<text x="394.7" y="190.2" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">15.9</text>
+<text x="394.7" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">0%</text>
+<rect x="453" y="188.1" width="54" height="99.9" rx="3" fill="#b79adf" stroke="none" stroke-width="1"/>
+<text x="480" y="182.1" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">17.3</text>
+<text x="480" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">5%</text>
+<rect x="538.3" y="180" width="54" height="108" rx="3" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="565.3" y="174" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">18.7</text>
+<text x="565.3" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">10%</text>
+<line x1="352" y1="288" x2="608" y2="288" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="352" y="338" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Bitcoin fell with everything else.</text>
+<rect x="640" y="112" width="288" height="240" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<text x="656" y="142" font-size="16" fill="#17283a" font-weight="700" text-anchor="start">2022</text>
+<rect x="671.7" y="235.1" width="54" height="52.9" rx="3" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<text x="698.7" y="229.1" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">4.6</text>
+<text x="698.7" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">0%</text>
+<rect x="757" y="207.6" width="54" height="80.4" rx="3" fill="#b79adf" stroke="none" stroke-width="1"/>
+<text x="784" y="201.6" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">7.0</text>
+<text x="784" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">5%</text>
+<rect x="842.3" y="180" width="54" height="108" rx="3" fill="#7a4fb5" stroke="none" stroke-width="1"/>
+<text x="869.3" y="174" font-size="15" fill="#17283a" font-weight="700" text-anchor="middle">9.4</text>
+<text x="869.3" y="306" font-size="14" fill="#17283a" font-weight="400" text-anchor="middle">10%</text>
+<line x1="656" y1="288" x2="912" y2="288" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="656" y="338" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Twice the loss with 10%.</text>
+<text x="32" y="382" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Why: VaR sees only the last 250 days, and on the worst of them bitcoin happened to rise.</text>
+<text x="32" y="406" font-size="15" fill="#485e73" font-weight="400" text-anchor="start">Each chart has its own scale.</text>
+</svg>

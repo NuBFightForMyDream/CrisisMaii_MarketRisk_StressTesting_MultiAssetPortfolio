@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+<title id="title">Should the fund lock its USD exchange rate?</title>
+<desc id="description">THB 65M of the THB 100M portfolio is in USD assets. Four steps decide how much to hedge: find the rate that can be locked in, test whether locking it reduces losses, collect the evidence, and recommend.</desc>
+<rect x="0.5" y="0.5" width="959" height="413" rx="12" fill="#ffffff" stroke="#d3dee8" stroke-width="1"/>
+<text x="32" y="34" font-size="15" fill="#2458bf" font-weight="700" text-anchor="start">STEP 08</text>
+<text x="32" y="68" font-size="26" fill="#17283a" font-weight="700" text-anchor="start">Should the fund lock its USD exchange rate?</text>
+<text x="32" y="96" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">Most of the THB 100M portfolio moves with the dollar:</text>
+<rect x="32" y="114" width="312" height="44" rx="6" fill="#f4f7fa" stroke="#d3dee8" stroke-width="1"/>
+<text x="48" y="142" font-size="16" fill="#17283a" font-weight="650" text-anchor="start">THB 35M in Thai stocks</text>
+<rect x="348" y="114" width="580" height="44" rx="6" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="364" y="142" font-size="16" fill="#ffffff" font-weight="650" text-anchor="start">THB 65M in USD assets</text>
+<text x="912" y="142" font-size="15" fill="#ffffff" font-weight="400" text-anchor="end">stocks, bonds, gold, cash</text>
+<text x="32" y="190" font-size="16" fill="#485e73" font-weight="400" text-anchor="start">A hedge locks the exchange rate on some of that THB 65M. Four steps to decide how much:</text>
+<rect x="32" y="208" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<path d="M121.8 256.3v-7.9a13.2 13.2 0 0 1 26.4 0v7.9" fill="none" stroke="#2458bf" stroke-width="5"/>
+<rect x="113" y="256.3" width="44" height="31.7" rx="6" fill="#2458bf" stroke="none" stroke-width="1"/>
+<text x="135" y="278.3" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">$</text>
+<text x="48" y="320" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">08.1  Forward price</text>
+<text x="48" y="346" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">What rate can</text>
+<text x="48" y="368" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">we lock in?</text>
+<line x1="243" y1="301" x2="257" y2="301" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M251.2 297L257 301L251.2 305" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="262" y="208" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="280" y="252" width="20.9" height="36" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="304.9" y="258" width="20.9" height="30" rx="2" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<rect x="329.7" y="257.4" width="20.9" height="30.6" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<rect x="379.4" y="243" width="20.9" height="45" rx="2" fill="#aebdcc" stroke="none" stroke-width="1"/>
+<rect x="404.3" y="237.6" width="20.9" height="50.4" rx="2" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<rect x="429.1" y="231" width="20.9" height="57" rx="2" fill="#2458bf" stroke="none" stroke-width="1"/>
+<line x1="278" y1="288" x2="452" y2="288" stroke="#485e73" stroke-width="1" stroke-linecap="round"/>
+<text x="278" y="320" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">08.2  Compare ratios</text>
+<text x="278" y="346" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Does locking it</text>
+<text x="278" y="368" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">reduce losses?</text>
+<line x1="473" y1="301" x2="487" y2="301" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M481.2 297L487 301L481.2 305" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="492" y="208" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="551" y="227" width="88" height="62" rx="5" fill="#ffffff" stroke="#08776c" stroke-width="2"/>
+<rect x="551" y="227" width="88" height="13" rx="4" fill="#08776c" stroke="none" stroke-width="1"/>
+<line x1="559" y1="255.8" x2="631" y2="255.8" stroke="#aebdcc" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="559" y1="271.7" x2="631" y2="271.7" stroke="#aebdcc" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="581" y1="240" x2="581" y2="288" stroke="#aebdcc" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="610" y1="240" x2="610" y2="288" stroke="#aebdcc" stroke-width="1.5" stroke-linecap="round"/>
+<text x="508" y="320" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">08.3  Report</text>
+<text x="508" y="346" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">Where is all</text>
+<text x="508" y="368" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">the evidence?</text>
+<line x1="703" y1="301" x2="717" y2="301" stroke="#485e73" stroke-width="2" stroke-linecap="round"/><path d="M711.2 297L717 301L711.2 305" fill="none" stroke="#485e73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="722" y="208" width="206" height="186" rx="10" fill="#f4f7fa" stroke="none" stroke-width="1"/>
+<rect x="738" y="248" width="174" height="20" rx="10" fill="#ffffff" stroke="#2458bf" stroke-width="2"/>
+<rect x="741" y="251" width="69.6" height="14" rx="7" fill="#7ea2e6" stroke="none" stroke-width="1"/>
+<text x="863.3" y="264" font-size="17" fill="#2458bf" font-weight="700" text-anchor="middle">?</text>
+<text x="738" y="320" font-size="14" fill="#2458bf" font-weight="700" text-anchor="start">08.4  Recommendation</text>
+<text x="738" y="346" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">What should</text>
+<text x="738" y="368" font-size="17" fill="#17283a" font-weight="700" text-anchor="start">the fund do?</text>
+</svg>

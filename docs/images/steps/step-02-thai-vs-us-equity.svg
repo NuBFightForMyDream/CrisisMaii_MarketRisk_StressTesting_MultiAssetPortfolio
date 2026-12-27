@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="584" viewBox="0 0 960 584" role="img" aria-labelledby="title desc" font-family="Thonburi, 'Noto Sans Thai', Tahoma, sans-serif">
+  <title id="title">หุ้นไทยกับหุ้นสหรัฐฯ ต่างกันยังไงในพอร์ตเงินบาท</title>
+  <desc id="desc">พอร์ต 100 ล้านบาท ลงทุน 35 ล้านบาทใน TDEX.BK ซึ่งอิงหุ้นไทย SET50 และ 25 ล้านบาทใน SPY ซึ่งอิงหุ้นสหรัฐฯ S&amp;P 500 ตัวอย่างเมื่อทั้งสองกองทุนขึ้น 10 เปอร์เซ็นต์ในสกุลเงินของตัวเอง หุ้นไทยโต 10 เปอร์เซ็นต์ในหน่วยบาท ส่วนหุ้นสหรัฐฯ โต 4.5 เปอร์เซ็นต์ในหน่วยบาทหากดอลลาร์อ่อนลง 5 เปอร์เซ็นต์</desc>
+  <rect x="1" y="1" width="958" height="582" rx="22" fill="#fff" stroke="#cad8e2" stroke-width="2"/>
+  <g fill="#142b3e">
+    <text x="40" y="61" font-size="33" font-weight="bold">หุ้นไทยกับหุ้นสหรัฐฯ ต่างกันยังไง?</text>
+    <text x="40" y="101" font-size="21" fill="#4c6376">equity แปลว่า “หุ้น” · ดูสองส่วนนี้ในพอร์ตสมมติ 100 ล้านบาท</text>
+  </g>
+
+  <rect x="40" y="130" width="428" height="254" rx="18" fill="#e8f5ef"/>
+  <rect x="492" y="130" width="428" height="254" rx="18" fill="#eaf0fe"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <g stroke="#117365">
+      <path d="M66 203v-23h14v23m3 0v-36h16v36m4 0v-26h15v26m-55 0h58m-32-29h4m-4 7h4m-4 7h4"/>
+      <circle cx="114" cy="164" r="12" fill="#e8f5ef"/>
+      <path d="M114 157v14m-3-12h4q4 2 0 5h-4v-5m4 5q4 2 0 5h-4v-5"/>
+    </g>
+    <g stroke="#3059aa">
+      <path d="M518 203v-22h14v22m4 0v-29h15v29m4 0v-37h16v37m-13-37v-5h10v5m-53 37h59m-33-22h4m-4 7h4m16-15h4m-4 7h4m-4 7h4"/>
+      <circle cx="566" cy="160" r="12" fill="#eaf0fe"/>
+      <path d="M566 153v14m4-11h-6q-4 2 0 4h4q4 2 0 4h-6"/>
+    </g>
+  </g>
+
+  <g fill="#142b3e">
+    <text x="138" y="172" font-size="23" font-weight="bold">หุ้นไทย</text>
+    <text x="138" y="197" font-size="17" font-family="Menlo, monospace" fill="#117365">thai_equity</text>
+    <text x="64" y="253" font-size="32" font-weight="bold">35 ล้านบาท</text>
+    <text x="64" y="292" font-size="20">ผ่านกองทุน TDEX.BK ที่อิง SET50</text>
+    <path d="M64 316h380" stroke="#b7d7ce"/>
+    <text x="64" y="353" font-size="20" font-weight="bold" fill="#117365">ราคากองทุนเป็นเงินบาทอยู่แล้ว</text>
+
+    <text x="590" y="172" font-size="23" font-weight="bold">หุ้นสหรัฐฯ</text>
+    <text x="590" y="197" font-size="17" font-family="Menlo, monospace" fill="#3059aa">us_equity</text>
+    <text x="516" y="253" font-size="32" font-weight="bold">25 ล้านบาท</text>
+    <text x="516" y="292" font-size="20">ผ่านกองทุน SPY ที่อิง S&amp;P 500</text>
+    <path d="M516 316h380" stroke="#c2d2f2"/>
+    <text x="516" y="353" font-size="20" font-weight="bold" fill="#3059aa">ราคากองทุนเป็นดอลลาร์ ต้องแปลงเป็นบาท</text>
+  </g>
+
+  <rect x="40" y="405" width="880" height="145" rx="16" fill="#f4f7fa"/>
+  <text x="64" y="439" font-size="20" font-weight="bold" fill="#142b3e">ตัวอย่างสมมติ · กองทุนทั้งสองขึ้น 10% แต่ดอลลาร์อ่อนลง 5% เทียบกับบาท</text>
+  <text x="64" y="480" font-size="19" fill="#245246">หุ้นไทย</text>
+  <text x="210" y="480" font-size="19" fill="#142b3e">35 ล้าน × 1.10 = 38.5 ล้านบาท</text>
+  <text x="894" y="480" text-anchor="end" font-size="23" font-weight="bold" fill="#117365">+10% ในหน่วยบาท</text>
+  <line x1="64" x2="896" y1="494" y2="494" stroke="#cad8e2"/>
+  <text x="64" y="526" font-size="19" fill="#3059aa">หุ้นสหรัฐฯ</text>
+  <text x="210" y="526" font-size="19" fill="#142b3e">25 ล้าน × 1.10 × 0.95 = 26.125 ล้านบาท</text>
+  <text x="894" y="526" text-anchor="end" font-size="23" font-weight="bold" fill="#3059aa">+4.5% ในหน่วยบาท</text>
+</svg>
